@@ -1,0 +1,1 @@
+Retrieval Accuracy\nAnswer Relevance\nContext Precision
